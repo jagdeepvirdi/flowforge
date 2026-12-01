@@ -27,7 +27,7 @@
     "@xyflow/react": "^12.12.0",
     "codemirror": "^6.0.1",
     "dagre": "^0.8.5",
-    "lucide-react": "^1.79.0",
+    "lucide-react": "^1.83.0",
     "qrcode": "^1.5.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -61,7 +61,7 @@
     "postcss": "^8.5.33",
     "tailwindcss": "^4.3.0",
     "typescript": "^6.0.3",
-    "vite": "^8.3.8",
+    "vite": "^8.4.0",
     "vitest": "^4.1.12"
   },
   "overrides": {
