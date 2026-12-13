@@ -1,5 +1,5 @@
 # ── Stage 1: build React frontend ─────────────────────────────────────────────
-FROM node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293 AS frontend
+FROM node:23-alpine@sha256:a34e14ef1df25b58258956049ab5a71ea7f0d498e41d0b514f4b8de09af09456 AS frontend
 WORKDIR /build
 COPY frontend/package*.json ./
 RUN npm ci --silent
